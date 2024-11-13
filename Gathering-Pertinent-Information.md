@@ -1,9 +1,8 @@
 Problem Definition 1(objective) : Design a mechanical counter which is user friendly, the machine should be portable and reliable.
 
-Problem Definition 2 (objective constraint) :  Design a mechanical counter which is user friendly, the machine should be portable and reliable. the machine should not exceed the weight more then 5kg it should be lesser , the dimension of this device is 25X25X30cm,which is made up of high quality materials like metal, returning knob, and digital tie. it is durable for 5years and has number of 5 digits and is  this device cost approximately RS4,000 to 6,000.
+Problem Definition 2 (objective + constraint) :  Design a mechanical counter which is user friendly, the machine should be portable and reliable. the machine should not exceed the weight more then 5kg it should be lesser , the dimension of this device is 25X25X30cm,which is made up of high quality materials like metal, returning knob, and digital tie. it is durable for 5years and has number of 5 digits and is  this device cost approximately RS4,000 to 6,000.
 
-Problem Definition 3(objective+constraint+functions) :   Design a mechanical counter which is user friendly, the machine should be portable and reliable.it can withstand heavy use in tough condition. the machine should not exceed the weight more then 5kg it should be lesser , the dimension of this device is 25X25X30cm,which is made up of high quality materials like metal, returning knob, and digital tie. it is durable for 5years and has number of 5 digits and is  mounted with 5 holes, this device cost approximately RS4,000 to 6,000. This device will display , mainly used for counting and it also the device can be ressetted.
-
+Problem Definition 3(objective+constraint+functions) :   Design a mechanical counter which is user friendly, the machine should be portable and reliable. the machine should not exceed the weight more then 5kg it should be lesser , the dimension of this device is 25X25X30cm,which is made up of high quality materials like metal, returning knob, and digital tie. it is durable for 5years and has number of 5 digits, this device cost approximately RS4,000 to 6,000. This device will display , mainly used for counting and it also the device can be ressetted.
 
 |S NO | Questions | Answers| Objective/ Constraint/ Functions|
 |-- | -- | --| --|
