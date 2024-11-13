@@ -13,12 +13,10 @@ Problem Definition 3(objective+constraint+functions) :   Design a mechanical cou
 |5 | What is the weight of the device ? | Less than 5kg| Constraint|
 |6 | What is it's durability ? | 5 years| Constraint|
 |7 | What are the materials used? | High quality materials like metal, returning knob and digital tie| Constraint|
-|8 | Will it withstand heavy use in tough condition? | Yes| Objective|
-|9 | Number of Mount holes used | 5| Constraint|
-|10 | Number of digits used in display | 5| Constraint|
-|11 | Is it reliable ? | Yes| Objective|
-|12 | What is the primary function? | Counting money|
-|13 | What is the dimension? | 25x25x30cm| Constraint|
-|14 | Is it resettable? | Yes| Function|
+|8 | Number of digits used in display | 5| Constraint|
+|9 | Is it reliable ? | Yes| Objective| 
+|10 | What is the primary function? | Counting money| Function|
+|11 | What is the dimension? | 25x25x30cm| Constraint|
+|12 | Is it resettable? | Yes| Function|
 
 
