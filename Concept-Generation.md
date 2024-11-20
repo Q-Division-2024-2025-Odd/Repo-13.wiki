@@ -13,6 +13,7 @@
 ![Function Tree](https://github.com/user-attachments/assets/939f9b52-0ef7-47f3-9447-00276a810512)
 
 ### 4.3 Morphological Chart
+![Screenshot (40)](https://github.com/user-attachments/assets/739f7c6b-61f1-43d5-a1d6-ab247c66787f)
 
 #### 4.4 Generated Concepts
 Design 1:
