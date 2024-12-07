@@ -49,7 +49,6 @@ cost | + | It is cost friendly as it is made up of plastic body and there is no 
 ## 5.2 SELECTED DESIGN
 The Selected design is the design which is taken as the datum and the value assigned for the datum is zero as it is for comparison
 
-![model](https://github.com/user-attachments/assets/78faa79f-f2bf-4e34-9cde-0616dc1b5498)
 ![Screenshot (37)](https://github.com/user-attachments/assets/59f6ac66-f8ff-4919-b31c-5ef8e3063962)
 
 ### 5.3 PRODUCT ARCHITECTURE
