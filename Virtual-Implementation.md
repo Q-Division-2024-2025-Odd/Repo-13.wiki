@@ -1,13 +1,16 @@
 ## 6.1 3D MODELING
+### 2D MODEL PARTS
+![Screenshot (87)](https://github.com/user-attachments/assets/d70ae9a0-c4e9-4e91-b9c6-5dd19f1fc3c6) 
+![Screenshot (88)](https://github.com/user-attachments/assets/83463119-8c41-4336-9b84-712ff82902ee)
+![Screenshot (89)](https://github.com/user-attachments/assets/eab74be9-4e4b-43a8-a2fd-1af0fcc79667)
+![Screenshot (90)](https://github.com/user-attachments/assets/b800188b-71d7-4cc7-81f2-02723197f23c)
+![Screenshot (91)](https://github.com/user-attachments/assets/1d4b5e3d-1b11-4e62-bc08-bf93516307d1)
+
 
 ## 6.2 CIRCUIT DIAGRAM 
-![Screenshot (83)](https://github.com/user-attachments/assets/8e6d617e-614c-4d27-89b1-dd60af8599be)
-
+![Screenshot (86)](https://github.com/user-attachments/assets/0124cb6f-1202-4cfc-bf3b-35d2ab74fdb0)
 
 ## 6.3 FLOW CHART
-https://drive.google.com/file/d/10i-VZJg248q9tVwk_a5T-uj9HVPE4iRA/view?usp=sharing
-
-![Screenshot (84)](https://github.com/user-attachments/assets/2789a8bb-ff1e-4f6e-964a-a02781171f8a)
 
 
 ## 6.4 BILLS OF MATERIALS (BOM)
