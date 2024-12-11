@@ -8,14 +8,45 @@
 
 
 ## 6.2 CIRCUIT DIAGRAM 
-![Screenshot (94)](https://github.com/user-attachments/assets/aa9fd208-fabf-43c5-b2ec-fd4869b2fb04)
+![Screenshot (106)](https://github.com/user-attachments/assets/439304ba-7bbc-4487-81c0-b7d58265a6e1)
+
 
 
 ## 6.3 FLOW CHART
+![Screenshot (94)](https://github.com/user-attachments/assets/b9188a48-89d0-4f94-8e14-835dc5d6f4c8)
 
 
 ## 6.4 BILLS OF MATERIALS (BOM)
 
+Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty | Fabrication process if needed
+-- | -- | -- | -- | -- | -- | --
+1 | Side wall |   | Acrylic sheet | 40cmX15cmX0.1cm | 2 | Yes
+2 | Side wall |   | Acrylic sheet | 20cmX10cmX0.1cm | 2 | Yes
+3 | Side wall |   | Acrylic sheet | 40cmX15cmX0.1cm and some portion is removed having L=13.3cm and B=10cm | 1 | Yes
+4 | Coil |   | Acrylic sheet | Radius=3cm,Thickness=0.1cm and having hole at the centre having radius=1mm | 6 | Yes
+5 | Coil |   | Acrylic sheet | Radius=2.5cm,Thickness=0.2cm with hole at the centre having radius=1mm | 3 | Yes
+6 | Straw |   | Plastic | L=15cm,Thickness=1mm | 5 | Yes
+7 | Coil holder |   | Plastic | L=45cm and Thickness=1mm | 2 | Yes
+8 | wall |   | Acrylic sheet | 20cmX13.3cmX0.1 | 1 | Yes
+9 | wall |   | Acrylic sheet | 20cmX13.3cmX0.1cm and having a hole at the centre i.e Square, side=6cm | 1 | Yes
+10 | Gear |   | Plastic | R=1.5cm, T=0.5cm | 1 | Yes
+11 | Gear |   | Plastic | R=3cm,T=0.5cm | 2 | Yes
+12 | Conveyor   belt |   | Rubber | - | 5 |  
+13 | DC Motor |   | Acrylic sheet | RPM~6000  V=5v | 1 |  
+14 | Buzzer |   | - | Loud=2KHz | 1 |  
+15 | LED |   | - | 5mm RED LED | 2 |  
+16 | Resistor |   | - | 1K and 10K | 1 |  
+17 | Diode |   | - | 1A  50V | 1 |  
+18 | Transistor |   | - | NPN BC337 | 1 |  
+19 | ESP32 |   | - | ESP-WROOM-32 | 1 |  
+20 | Fingerprint sensor |   | - | TTL (GT-511C3) | 1 |  
+21 | Coil |   | Acrylic sheet | R=1.5cm, T=1.5cm | 2 | Yes
+22 | Coil |   | Acrylic sheet | R=3cm,T=1.5cm | 2 | Yes
+23 | Jumper wires(M-M) |   | - | - | 10 |  
+24 | Jumper wires(M-F) |   | - | - | 10 |  
+
+
 ## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 
 ## 6.6 3D MODEL
+https://cad.onshape.com/documents/5070b3fc1de0dd84bb3a30be/w/7a5d0c6bd4f248083acb018e/e/35dd72e01d03a2fed8d8e7c7?renderMode=0&uiState=67587a7a96941c50dfe5759d
