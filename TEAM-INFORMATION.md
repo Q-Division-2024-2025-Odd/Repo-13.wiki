@@ -1,4 +1,3 @@
-# TEAM NO 13
 
 |S NO|NAME|ROLL NO|USN|MAIL ID|
 |--|--|--|--|--|
